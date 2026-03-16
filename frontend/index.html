@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de Usuario</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="card">
+        <h1>Formulario de Usuario</h1>
+        <form id="userForm" method="post" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" />
+          </div>
+
+          <div class="field">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" />
+          </div>
+
+          <div class="field">
+            <label for="dni">DNI</label>
+            <input type="text" id="dni" name="dni" />
+          </div>
+
+          <div class="field">
+            <label for="sexo">Sexo</label>
+            <select id="sexo" name="sexo">
+              <option value="" selected>Seleccione una opción</option>
+              <option value="Masculino">Masculino</option>
+              <option value="Femenino">Femenino</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="mail">Mail</label>
+            <input type="text" id="mail" name="mail" />
+          </div>
+
+          <div id="actionsRow" class="actions single-action">
+            <button type="button" id="cancelarBtn" class="button secondary is-hidden">
+              Cancelar
+            </button>
+            <button type="submit" id="enviarBtn" class="button primary">
+              Enviar
+            </button>
+          </div>
+        </form>
+
+        <div
+          id="responseBox"
+          class="response hidden"
+          role="status"
+          aria-live="polite"
+        ></div>
+      </section>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

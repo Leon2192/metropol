@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(155deg, #f5f7fb 0%, #e3ebf7 100%);
+  color: #1f2a37;
+}
+
+.layout {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  padding: 28px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 16px 36px rgba(28, 44, 66, 0.12);
+}
+
+h1 {
+  margin: 0 0 24px;
+  text-align: center;
+  font-size: 1.55rem;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input,
+select {
+  width: 100%;
+  height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #c9d4e5;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #fff;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #4d80f0;
+  box-shadow: 0 0 0 3px rgba(77, 128, 240, 0.2);
+}
+
+.actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions.single-action {
+  gap: 0;
+}
+
+.button {
+  width: 100%;
+  height: 42px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button.is-hidden {
+  display: none;
+}
+
+.button.primary {
+  color: #ffffff;
+  background-color: #2f67db;
+}
+
+.button.primary:hover {
+  background-color: #2558c2;
+}
+
+.button.secondary {
+  color: #314154;
+  background-color: #eef2f8;
+  border-color: #d4ddeb;
+}
+
+.button.secondary:hover {
+  background-color: #e4ebf6;
+}
+
+.response {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border: 1px solid;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.response.hidden {
+  display: none;
+}
+
+.response.success {
+  color: #0a5736;
+  background-color: #e7f7ef;
+  border-color: #9fd7bc;
+}
+
+.response.error {
+  color: #7f1d1d;
+  background-color: #fdeaea;
+  border-color: #f4b2b2;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 22px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
